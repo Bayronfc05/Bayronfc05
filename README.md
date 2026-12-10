@@ -19,17 +19,22 @@
 
 - 🎓 Estudiante de último semestre de **Ingeniería de Sistemas y Computación** en la **UPTC**.
 - ⚙️ Me enfoco en **backend**: APIs REST, bases de datos y arquitectura limpia.
-- ☁️ Me apasiona la **nube** y estoy profundizando en **AWS**.
+- ☁️ Trabajo con **AWS** (Lambda, CDK, Cognito, RDS, S3) en proyectos reales de la Fundación CEPAV.
 - 💼 Busco **trabajo remoto de medio tiempo u horario flexible** (incluido nocturno).
 - 📫 Escríbeme a **bayronfc2003@gmail.com**.
 
 ### 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,flask,js,html,css&theme=dark" alt="Lenguajes y frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=aws,rust,c,docker,linux,mysql,postgres,git,github,vscode&theme=dark" alt="Nube y herramientas"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,flask,ts,nodejs,js,html,css&theme=dark" alt="Lenguajes y frameworks"/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,githubactions,docker,linux,postgres,mysql,rust,c,git,vscode&theme=dark" alt="Nube y herramientas"/>
 </p>
 <p align="center">
+  <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="Lambda"/>
+  <img src="https://img.shields.io/badge/AWS%20CDK-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="CDK"/>
+  <img src="https://img.shields.io/badge/Cognito-DD344C?style=flat-square&logo=amazoncognito&logoColor=white" alt="Cognito"/>
+  <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="S3"/>
+  <img src="https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white" alt="RDS"/>
   <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
   <img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/>
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" alt="REST"/>
@@ -50,6 +55,7 @@
 
 | | Proyecto | Descripción | Stack |
 |---|---|---|---|
+| 🌿 | [**Turismo Rural Colombia**](https://www.turismoruralcolombia.com) · Fundación CEPAV | Backend serverless en AWS para una plataforma de ecoturismo rural: API con Lambdas, autenticación con Cognito (incluido Google), PostgreSQL en RDS, fotos en S3 e infraestructura como código con CDK y despliegue con GitHub Actions. | AWS CDK · Lambda · Cognito · RDS · S3 · TypeScript |
 | ⚡ | [**Validador JSON/XML con autómatas de pila**](https://github.com/leonardo079/Validador_de_Esquemas_JSON-XML_con_Aut-matas_de_Pila_Ponderados) | Compilador que traduce JSON Schema (y un subconjunto de XSD/DTD) a un autómata de pila ponderado y genera validadores nativos en C y Rust que validan en streaming, sin AST. Con fuzzing, sandbox Docker y servidor con Caddy. Con [@leonardo079](https://github.com/leonardo079). | Rust · C · Docker |
 | 💧 | [**Monitoreo de calidad del agua**](https://github.com/monxvoll/monitoreo-calidad-agua) | Sistema de monitoreo de calidad de agua en ríos. | Java · Spring Boot · Oracle SQL |
 
