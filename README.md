@@ -74,4 +74,11 @@
   <img height="170" src="https://streak-stats.demolab.com?user=Bayronfc05&theme=tokyonight&hide_border=true" alt="Racha de contribuciones"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bayronfc05/Bayronfc05/output/github-snake-dark.svg"/>
+    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/Bayronfc05/Bayronfc05/output/github-snake.svg"/>
+  </picture>
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer&animation=twinkling" alt="footer"/>
