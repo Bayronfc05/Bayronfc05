@@ -62,11 +62,7 @@
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bayronfc05&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados"/>
   <img height="170" src="https://streak-stats.demolab.com?user=Bayronfc05&theme=tokyonight&hide_border=true" alt="Racha de contribuciones"/>
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bayronfc05&theme=tokyo-night&hide_border=true&area=true" alt="Actividad"/>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="footer"/>
